@@ -1,0 +1,13 @@
+{
+  "name": "scheduled-creator-pdf-report",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "example": "node --experimental-strip-types src/creator_report.ts",
+    "test": "node --experimental-strip-types --test test/report_decision.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "zod": "^3.23.8" },
+  "devDependencies": { "typescript": "^5.6.3", "@types/node": "^22.0.0" }
+}
